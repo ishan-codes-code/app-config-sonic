@@ -1,7 +1,7 @@
 {
   "maintenance": {
-    "enabled": false,
-    "message": ""
+    "enabled": true,
+    "message": "We are fixing some bugs 🐛"
   },
   "native": {
     "version": "3.0.0",
