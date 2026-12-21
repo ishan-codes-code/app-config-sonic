@@ -10,7 +10,7 @@
     "updateUrl": "https://music-sonic.vercel.app"
   },
   "ota": {
-    "version": "4.0.0",
+    "version": "3.0.0",
     "force": false,
     "message": ""
   }
