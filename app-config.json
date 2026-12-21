@@ -4,13 +4,13 @@
     "message": "We are fixing some bugs 🐛"
   },
   "native": {
-    "version": "3.0.0",
-    "minRequiredVersion": "3.0.0",
+    "version": "4.0.0",
+    "minRequiredVersion": "4.0.0",
     "forceUpdate": false,
-    "updateUrl": "https://drive.google.com/file/d/1nwe9PAQOUQmKanFF3vMVLgf510DWivPk/view?usp=drivesdk"
+    "updateUrl": "https://music-sonic.vercel.app"
   },
   "ota": {
-    "version": "3.0.0",
+    "version": "4.0.0",
     "force": false,
     "message": ""
   }
