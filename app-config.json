@@ -7,7 +7,7 @@
     "version": "4.0.0",
     "minRequiredVersion": "4.0.0",
     "forceUpdate": false,
-    "updateUrl": "https://music-sonic.vercel.app"
+    "updateUrl": "https://github.com/ishan-codes-code/sonic-music/releases/download/v4.0.0/application-b1751593-9997-4dae-a99b-3df0ba13a086.apk"
   },
   "ota": {
     "version": "3.0.0",
